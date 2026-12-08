@@ -1,0 +1,2 @@
+run	patients	libraries	design_columns	residual_df	minimum_libraries	modelled	beta_retried	beta_unconverged	finite_wald_p	adjusted	filter_threshold	fit_type	higher_fdr05	lower_fdr05
+ffpe_swap	58	116	59	57	12	24771	18	18	24753	24753	2.17705156195377	parametric	8646	8142

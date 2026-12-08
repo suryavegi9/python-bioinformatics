@@ -1,0 +1,40 @@
+name	value	database
+DBSCHEMAVERSION	2.1	org.Hs.eg.db
+Db type	OrgDb	org.Hs.eg.db
+Supporting package	AnnotationDbi	org.Hs.eg.db
+DBSCHEMA	HUMAN_DB	org.Hs.eg.db
+ORGANISM	Homo sapiens	org.Hs.eg.db
+SPECIES	Human	org.Hs.eg.db
+EGSOURCEDATE	2026-Mar18	org.Hs.eg.db
+EGSOURCENAME	Entrez Gene	org.Hs.eg.db
+EGSOURCEURL	ftp://ftp.ncbi.nlm.nih.gov/gene/DATA	org.Hs.eg.db
+CENTRALID	EG	org.Hs.eg.db
+TAXID	9606	org.Hs.eg.db
+GOSOURCENAME	Gene Ontology	org.Hs.eg.db
+GOSOURCEURL	https://current.geneontology.org/ontology/go-basic.obo	org.Hs.eg.db
+GOSOURCEDATE	2026-01-23	org.Hs.eg.db
+GOEGSOURCEDATE	2026-Mar18	org.Hs.eg.db
+GOEGSOURCENAME	Entrez Gene	org.Hs.eg.db
+GOEGSOURCEURL	ftp://ftp.ncbi.nlm.nih.gov/gene/DATA	org.Hs.eg.db
+KEGGSOURCENAME	KEGG GENOME	org.Hs.eg.db
+KEGGSOURCEURL	ftp://ftp.genome.jp/pub/kegg/genomes	org.Hs.eg.db
+KEGGSOURCEDATE	2011-Mar15	org.Hs.eg.db
+GPSOURCENAME	UCSC Genome Bioinformatics (Homo sapiens)	org.Hs.eg.db
+GPSOURCEURL	ftp://hgdownload.cse.ucsc.edu/goldenPath/hg38/database	org.Hs.eg.db
+GPSOURCEDATE	UTC-Mar19	org.Hs.eg.db
+ENSOURCEDATE	2025-Sep03	org.Hs.eg.db
+ENSOURCENAME	Ensembl	org.Hs.eg.db
+ENSOURCEURL	ftp://ftp.ensembl.org/pub/current_fasta	org.Hs.eg.db
+UPSOURCENAME	Uniprot	org.Hs.eg.db
+UPSOURCEURL	http://www.UniProt.org/	org.Hs.eg.db
+UPSOURCEDATE	Fri Mar 20 10:22:53 2026	org.Hs.eg.db
+GOSOURCENAME	Gene Ontology	GO.db
+GOSOURCEURL	https://current.geneontology.org/ontology/go-basic.obo	GO.db
+GOSOURCEDATE	2026-01-23	GO.db
+Db type	GODb	GO.db
+package	AnnotationDbi	GO.db
+DBSCHEMA	GO_DB	GO.db
+GOEGSOURCEDATE	2026-Mar18	GO.db
+GOEGSOURCENAME	Entrez Gene	GO.db
+GOEGSOURCEURL	ftp://ftp.ncbi.nlm.nih.gov/gene/DATA	GO.db
+DBSCHEMAVERSION	2.1	GO.db

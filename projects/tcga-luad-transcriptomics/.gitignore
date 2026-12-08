@@ -1,0 +1,8 @@
+/data/raw/
+/data/derived/counts_*
+/.Rhistory
+/.RData
+
+# Local exploratory files
+/import pandas as pd.swift
+/scripts/01_inspect_metadata.py

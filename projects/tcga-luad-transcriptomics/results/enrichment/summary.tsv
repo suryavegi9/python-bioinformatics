@@ -1,0 +1,5 @@
+database	direction	terms	significant	background_size	n_de
+GO Biological Process	higher	4465	369	15233	6027
+GO Biological Process	lower	4465	970	15233	5430
+Reactome	higher	1391	433	10050	4140
+Reactome	lower	1391	113	10050	3472

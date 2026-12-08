@@ -1,0 +1,6 @@
+stage	files	primary_tumor	normal	recurrent_tumor	cases
+Downloaded	601	540	59	2	518
+Primary and normal	599	540	59	0	518
+After FFPE exclusion	587	528	59	0	518
+Curated	576	517	59	0	518
+Paired	116	58	58	0	58

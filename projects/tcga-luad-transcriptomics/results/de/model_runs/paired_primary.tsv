@@ -1,0 +1,2 @@
+run	patients	libraries	design_columns	residual_df	minimum_libraries	modelled	beta_retried	beta_unconverged	finite_wald_p	adjusted	filter_threshold	fit_type	higher_fdr05	lower_fdr05
+paired_primary	58	116	59	57	12	24327	9	9	24318	24318	2.22063105205329	parametric	8837	8826

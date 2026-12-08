@@ -1,0 +1,4 @@
+run	patients	samples_swapped	shared_wald	shared_bh	lfc_spearman	median_abs_lfc_change	both_fdr05	both_fdr05_same_direction	primary_only_fdr05	sensitivity_only_fdr05	jaccard_fdr05	refit
+alternative_aliquot	58	6	24212	24212	0.994347893665124	0.044215318096655	16707	16707	895	609	0.917412552852671	TRUE
+ffpe_swap	58	6	24221	24221	0.977213862123454	0.120787459143269	15378	15378	2222	1125	0.821255006675567	TRUE
+without_oct	58	0	24318	24318	1	0	17663	17663	0	0	1	FALSE

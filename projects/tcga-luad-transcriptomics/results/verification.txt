@@ -1,0 +1,12 @@
+Python 3.12.0
+PASS: 601-file partition, 576 unique curated samples, 58 complete pairs, 11 distinct duplicates
+PASS: all paired counts match the curated matrix; 6 complete columns match original STAR TSVs
+PASS: 17,663 FDR-only genes and 6,607 genes at FDR < 0.05 and absolute log2 fold change >= 1
+PASS: pairwise shared Wald and BH gene universes and sensitivity overlap
+PASS: model rank, filtering, optimizer exclusions, directional discoveries, and all BH calculations
+PASS: five publication figures in PDF and PNG and two additional QC PNGs
+PASS: SHA-256 confirms 34 protected results tables and matched PCA/volcano assets are unchanged.
+PASS: 11 relative README links and images resolve. All 10 external references were opened.
+PASS: tracked files and release candidates contain no raw data, expression matrices, temporary files, or credential patterns. The sibling archive is outside the candidate list.
+PASS: MA plotting uses open circles for estimable genes without adjusted P values. The heatmap legend reads Row Z-score, with adjacent normal and tumor columns in each case.
+PASS: 62 staged files match the audited project allowlist. Git normalized line endings only in 30 protected TSVs; their values and the protected figure bytes match the verified inputs.
